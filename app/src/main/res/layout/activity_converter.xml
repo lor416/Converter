@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+
+        <EditText android:id="@+id/etNumber" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Введите число" android:inputType="text"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Из системы:"/>
+        <RadioGroup android:id="@+id/rgFrom" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="horizontal"
+            android:checkedButton="@+id/from10">
+            <RadioButton android:id="@+id/from2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2"/>
+            <RadioButton android:id="@+id/from8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="8"/>
+            <RadioButton android:id="@+id/from10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10"/>
+        </RadioGroup>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="В систему:"/>
+        <RadioGroup android:id="@+id/rgTo" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="horizontal"
+            android:checkedButton="@+id/to2">
+            <RadioButton android:id="@+id/to2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2"/>
+            <RadioButton android:id="@+id/to8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="8"/>
+            <RadioButton android:id="@+id/to10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10"/>
+        </RadioGroup>
+
+        <CheckBox android:id="@+id/cbNegative" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Разрешить 0 и отрицательные"/>
+
+        <Button android:id="@+id/btnConvert" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Перевести"/>
+
+        <TextView android:id="@+id/tvResult" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textSize="22sp" android:text="Результат:"/>
+
+        <Button android:id="@+id/btnBack" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:text="Назад"/>
+    </LinearLayout>
+</ScrollView>
